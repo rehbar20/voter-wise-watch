@@ -1,0 +1,1 @@
+ALTER TABLE public.voter_records ADD COLUMN father_name TEXT;
